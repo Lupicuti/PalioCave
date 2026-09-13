@@ -78,7 +78,7 @@ function showSection(game) {
 
     if (['conca', 'anelli', 'ruzzica', 'sacchi'].includes(game)) {
         buildRankingForm(game);
-    } else if (['arco', 'balestra'].includes(game)) {
+    } else if (['arco', 'balestra', 'bambini'].includes(game)) {
         buildPointsForm(game);
     } else if (['palla', 'fune'].includes(game)) {
         buildTournamentForm(game);
@@ -143,7 +143,19 @@ function buildRankingForm(game) {
 
 function buildPointsForm(game) {
     document.getElementById('points-section').classList.remove('hidden');
-    document.getElementById('points-title').innerText = "Punteggio: " + game.toUpperCase();
+    const titles = {
+        arco: 'Punti Tiro con l\'Arco',
+        balestra: 'Punti Balestra',
+        bambini: 'Giochi Popolari per Bambini'
+    };
+    const descs = {
+        arco: 'Inserisci i punti esatti realizzati sul bersaglio (da 0 a 100).',
+        balestra: 'Inserisci i punti esatti realizzati sul bersaglio (da 0 a 100).',
+        bambini: 'Inserisci i punti Palio assegnati a ciascuna contrada per i Giochi Popolari per Bambini.'
+    };
+    document.getElementById('points-title').innerText = titles[game] || 'Punti Gara';
+    const descEl = document.getElementById('points-desc');
+    if (descEl) descEl.innerText = descs[game] || 'Inserisci i punti esatti realizzati.';
     
     const container = document.getElementById('points-rows');
     container.innerHTML = '';

@@ -10,7 +10,7 @@ const contrade = [
     { id: "ceppo",   name: "Ceppo",                    stemma: "assets/images/contrade/contrada-ceppo.webp" }
 ];
 
-const allGamesList = ['palla', 'fune', 'conca', 'anelli', 'ruzzica', 'sacchi', 'arco', 'balestra'];
+const allGamesList = ['palla', 'fune', 'conca', 'anelli', 'ruzzica', 'sacchi', 'arco', 'balestra', 'bambini'];
 
 const gameDisplayNames = {
     palla:    "Palla Grossa",
@@ -20,7 +20,8 @@ const gameDisplayNames = {
     ruzzica:  "Gioco della Ruzzica",
     sacchi:   "Corsa con i Sacchi",
     arco:     "Tiro con l'Arco",
-    balestra: "Balestra Antica"
+    balestra: "Balestra Antica",
+    bambini:  "Giochi Popolari per Bambini"
 };
 
 const gruppiPalla = { A: ["campo", "stefano", "smvr", "4sc"], B: ["ceppo", "lorenzo", "rocca"] };
@@ -57,6 +58,7 @@ function renderDefaultState() {
     renderRanking('sacchi',   null);
     renderShootingScore('arco',      null);
     renderShootingScore('balestra',  null);
+    renderShootingScore('bambini',   null);
 
     const updateEl = document.getElementById('last-update');
     if (updateEl) {
@@ -85,6 +87,7 @@ try {
                 const sacchiWinner= renderRanking('sacchi',   data.giochi?.sacchi  ?? null);
                 const arcoWinner  = renderShootingScore('arco',     data.giochi?.arco      ?? null);
                 const balestraWinner=renderShootingScore('balestra', data.giochi?.balestra  ?? null);
+                const bambiniWinner =renderShootingScore('bambini',  data.giochi?.bambini   ?? null);
 
                 // 2. Check if all games are finished
                 const gameWinners = {
@@ -95,7 +98,8 @@ try {
                     ruzzica: ruzzicaWinner,
                     sacchi: sacchiWinner,
                     arco: arcoWinner,
-                    balestra: balestraWinner
+                    balestra: balestraWinner,
+                    bambini: bambiniWinner
                 };
 
                 const allFinished = allGamesList.every(g => Boolean(gameWinners[g]));
