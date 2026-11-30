@@ -44,6 +44,7 @@
                 <a href="live.html" style="color:var(--gold); font-weight:bold;">LIVE 🔴</a>
                 <a href="albo.html">Albo d'Oro</a>
                 <a href="programma.html">Programma</a>
+                <a href="conferenza.html">Conferenza</a>
                 <a href="eventicollaborazioni.html">Eventi</a>
             </nav>
             <div class="header-social" aria-label="Social media">
@@ -80,6 +81,7 @@
         <a href="live.html" style="color:var(--gold); font-weight:bold;">LIVE 🔴</a>
         <a href="albo.html">Albo d'Oro</a>
         <a href="programma.html">Programma</a>
+        <a href="conferenza.html">Conferenza</a>
         <a href="eventicollaborazioni.html">Eventi</a>
     </nav>
     <div class="drawer-social">
@@ -118,7 +120,60 @@
     </div>
 </section>
 
+<!-- ============================================================ CONFERENZA 2026 (box in evidenza) -->
+<section class="conf-banner" id="conferenza-2026" aria-labelledby="conf-banner-heading">
+    <div class="container">
+        <div class="conf-banner-inner">
+            <button type="button" class="conf-thumb" data-open-poster aria-label="Ingrandisci la locandina della conferenza">
+                <img src="assets/images/locandina-conferenza-2026.jpg" width="1132" height="1600" loading="lazy"
+                     alt="Locandina della 1ª Conferenza per il 30° anniversario dell'Associazione, lunedì 14 dicembre 2026, ore 17:30, Aula Consiliare del Comune di Cave">
+            </button>
+            <div class="conf-banner-text">
+                <span class="conf-badge conf-badge-gold">1ª CONFERENZA | 30° ANNIVERSARIO (1996–2026)</span>
+                <h2 id="conf-banner-heading">La Pace di Cave: <span>Grandi speranze. Paolo IV, la guerra, la pace.</span></h2>
+                <ul class="conf-chips">
+                    <li>📅 Lunedì 14 Dicembre 2026, ore 17:30</li>
+                    <li>📍 Aula Consiliare – Cave (RM)</li>
+                    <li>🎟 Ingresso Libero</li>
+                </ul>
+                <p>Con Christian Velluti e il Prof. Giampiero Brunelli: la nascita dell'Associazione, Papa Paolo IV e la Pace di Cave.</p>
+                <div class="conf-actions">
+                    <a class="btn btn-gold" href="conferenza.html">Scopri tutti i dettagli</a>
+                    <button type="button" class="btn btn-outline" id="conf-ics">Aggiungi al calendario</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
+<!-- ============================================================ TEASER (solo home) -->
+<section class="teaser" aria-labelledby="teaser-heading">
+    <div class="container">
+        <div class="teaser-card">
+            <div class="teaser-visual" aria-hidden="true">
+                <svg class="glow" viewBox="0 0 200 200"><circle cx="100" cy="100" r="70" fill="#6E1D1B"/><rect x="30" y="60" width="140" height="80" rx="10" fill="#C9A84C"/></svg>
+                <svg class="seal" viewBox="0 0 200 200">
+                    <rect x="25" y="55" width="150" height="90" rx="8" fill="#F8E8D0" stroke="#C9A84C" stroke-width="3"/>
+                    <path d="M25 80h150M25 100h150M25 120h150" stroke="#C9A84C" stroke-width="1" opacity=".35"/>
+                    <path d="M92 140l-10 40 18-12 18 12-10-40z" fill="#4a1313"/>
+                    <circle cx="100" cy="100" r="34" fill="#6E1D1B"/>
+                    <circle cx="100" cy="100" r="27" fill="none" stroke="#C9A84C" stroke-width="2" stroke-dasharray="3 3"/>
+                    <path d="M100 82l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z" fill="#C9A84C"/>
+                </svg>
+            </div>
+            <div>
+                <span class="conf-badge">PROSSIMAMENTE SUL SITO</span>
+                <h2 id="teaser-heading">Un documento straordinario sta per tornare alla luce...</h2>
+                <p>In occasione del trentennale dell'Associazione, stiamo preparando un'iniziativa speciale dedicata alle radici storiche della nostra città. Presto su queste pagine sarà svelato un prezioso contributo inedito custodito dalla storia. Restate connessi!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="lightbox" id="conf-lightbox" role="dialog" aria-modal="true" aria-label="Locandina ingrandita">
+    <button type="button" class="lightbox-close" aria-label="Chiudi">&times;</button>
+    <img src="assets/images/locandina-conferenza-2026.jpg" alt="Locandina ingrandita della 1ª Conferenza per il 30° anniversario dell'Associazione, 14 dicembre 2026, ore 17:30, Cave">
+</div>
 
 <!-- ============================================================ INTRO QUOTE -->
 <section class="section-pad section-cream reveal" aria-labelledby="intro-heading">
@@ -387,6 +442,7 @@
                     <a href="palio.html">Il Palio</a>
                     <a href="albo.html">Albo d'Oro</a>
                     <a href="programma.html">Programma 2026</a>
+                    <a href="conferenza.html">Conferenza 2026</a>
                     <a href="eventicollaborazioni.html">Eventi</a>
                 </nav>
             </div>
@@ -519,5 +575,6 @@
 </div>
 
 <script src="js/main.js"></script>
+<script src="js/conferenza.js"></script>
 </body>
 </html>
