@@ -1947,3 +1947,110 @@ a { text-decoration: none; color: inherit; }
 
 
 
+
+/* ============================================================
+   CONFERENZA 30° ANNIVERSARIO + TEASER
+   ============================================================ */
+.conf-section { background: linear-gradient(180deg, var(--cream) 0%, var(--cream-dk) 100%); position: relative; }
+.conf-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: start; }
+.conf-poster { margin: 0 auto; max-width: 440px; width: 100%; }
+.conf-poster-btn { display: block; width: 100%; padding: 10px; border: 1px solid var(--gold); background: var(--parchment); border-radius: var(--radius-md); box-shadow: var(--shadow-lg); cursor: zoom-in; transition: var(--transition); }
+.conf-poster-btn:hover { transform: translateY(-3px); box-shadow: 0 16px 56px rgba(92,26,26,.35); }
+.conf-poster-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.conf-poster-btn img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
+.conf-zoom-cta { display: flex; justify-content: center; margin-top: 1.1rem; }
+.conf-badge { display: inline-block; background: var(--burgundy); color: var(--cream); font-family: var(--font-sans); font-size: .75rem; font-weight: 700; letter-spacing: .08em; padding: .5rem 1rem; border-radius: 999px; margin-bottom: 1rem; }
+.conf-title { font-family: var(--font-serif); color: var(--burgundy); font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.2; margin-bottom: 1.5rem; }
+.conf-title span { display: block; font-size: .62em; color: var(--ink-lt); margin-top: .5rem; font-weight: 600; }
+.conf-info { list-style: none; padding: 0; margin: 0 0 1.75rem; display: grid; gap: .75rem; }
+.conf-info li { display: flex; gap: 1rem; align-items: center; background: var(--parchment); border-left: 4px solid var(--burgundy); border-radius: var(--radius-sm); padding: .85rem 1.1rem; box-shadow: var(--shadow-sm); }
+.conf-info svg { flex: 0 0 28px; width: 28px; height: 28px; stroke: var(--burgundy); fill: none; stroke-width: 1.8; }
+.conf-info small { display: block; font-family: var(--font-sans); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--slate); font-weight: 600; }
+.conf-info strong { font-family: var(--font-sans); font-size: 1.02rem; color: var(--ink); }
+.conf-text p { font-size: 1.15rem; line-height: 1.7; color: var(--ink-lt); margin-bottom: 1rem; }
+.conf-details { display: grid; gap: .75rem; margin: 1.5rem 0; }
+.conf-details details { background: var(--parchment); border: 1px solid var(--cream-dk); border-radius: var(--radius-sm); padding: .85rem 1.1rem; }
+.conf-details summary { cursor: pointer; font-family: var(--font-serif); font-weight: 700; color: var(--burgundy); }
+.conf-details ul { margin: .75rem 0 0; padding-left: 1.2rem; color: var(--ink-lt); font-size: 1.05rem; line-height: 1.6; }
+.conf-actions { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+.conf-actions .btn-burgundy { background: var(--burgundy); color: var(--cream); }
+.conf-actions .btn-burgundy:hover { background: var(--burgundy-lt); transform: translateY(-2px); }
+.conf-actions .btn-ghost { border: 2px solid var(--burgundy); color: var(--burgundy); }
+.conf-actions .btn-ghost:hover { background: var(--burgundy); color: var(--cream); transform: translateY(-2px); }
+
+.teaser { background: #F3DEC5; padding: 0 0 5rem; }
+.teaser-card { position: relative; overflow: hidden; border-radius: var(--radius-lg); background: radial-gradient(circle at 20% 30%, #f8e8d0, #e6c9a2 70%); border: 1px solid var(--gold); box-shadow: var(--shadow-lg); display: grid; grid-template-columns: 1fr; align-items: center; gap: 1.5rem; padding: 2.5rem 1.5rem; text-align: center; }
+.teaser-card::before { content: ""; position: absolute; inset: 8px; border: 1px dashed rgba(110,29,27,.35); border-radius: calc(var(--radius-lg) - 8px); pointer-events: none; }
+.teaser-visual { position: relative; width: 200px; height: 200px; margin: 0 auto; }
+.teaser-visual svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.teaser-visual .glow { filter: blur(14px); opacity: .55; transform: scale(1.15); }
+.teaser-visual .seal { animation: teaserFloat 5s ease-in-out infinite; filter: drop-shadow(0 8px 10px rgba(0,0,0,.3)); }
+@keyframes teaserFloat { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
+.teaser-card h2 { font-family: var(--font-serif); color: var(--burgundy); font-size: clamp(1.4rem, 3vw, 2.1rem); line-height: 1.3; margin: .5rem 0 1rem; }
+.teaser-card p { font-size: 1.15rem; line-height: 1.7; color: var(--ink-lt); max-width: 640px; margin: 0 auto; }
+.teaser-card .conf-badge { background: transparent; color: var(--burgundy); border: 1.5px solid var(--burgundy); }
+
+.lightbox { position: fixed; inset: 0; z-index: 3000; background: rgba(20,8,8,.92); display: none; align-items: center; justify-content: center; padding: 1rem; cursor: zoom-out; }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: var(--radius-sm); box-shadow: var(--shadow-lg); }
+.lightbox-close { position: absolute; top: 1rem; right: 1rem; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--cream); color: var(--burgundy); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+
+@media (min-width: 900px) {
+  .conf-grid { grid-template-columns: minmax(300px, 5fr) 7fr; gap: 3.5rem; }
+  .conf-poster { position: sticky; top: 100px; }
+  .teaser-card { grid-template-columns: 220px 1fr; text-align: left; padding: 3rem; gap: 3rem; }
+  .teaser-card p { margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .teaser-visual .seal { animation: none; } }
+
+/* --- Pagina Conferenza: vetrina locandina --- */
+.page-hero.hero-conferenza::before { background-image: url('../assets/images/corteo-bg.webp'); }
+.conf-showcase { position: relative; max-width: 460px; width: 100%; margin: 0 auto; padding: 2rem 1.5rem 1.5rem; border-radius: var(--radius-lg); background: radial-gradient(circle at 30% 20%, var(--burgundy-lt), #3a0f0f 80%); box-shadow: var(--shadow-lg); text-align: center; }
+.conf-frame { position: relative; padding: 14px; background: linear-gradient(135deg, var(--gold-lt), var(--gold) 50%, #9c7c2e); border-radius: 6px; transform: rotate(-1.5deg); transition: var(--transition); box-shadow: 0 14px 34px rgba(0,0,0,.45); }
+.conf-showcase:hover .conf-frame { transform: rotate(0); }
+.conf-frame .conf-poster-btn { padding: 0; border: 0; border-radius: 2px; background: none; box-shadow: none; position: relative; overflow: hidden; }
+.conf-frame .conf-poster-btn:hover { transform: none; box-shadow: none; }
+.conf-zoom-hint { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); background: rgba(92,26,26,.88); color: var(--cream); font-family: var(--font-sans); font-size: .78rem; padding: .4rem .9rem; border-radius: 999px; opacity: 0; transition: var(--transition); white-space: nowrap; }
+.conf-poster-btn:hover .conf-zoom-hint, .conf-poster-btn:focus-visible .conf-zoom-hint { opacity: 1; }
+@media (hover: none) { .conf-zoom-hint { opacity: 1; } }
+.conf-corner { position: absolute; width: 22px; height: 22px; border: 2px solid var(--burgundy); z-index: 2; pointer-events: none; }
+.conf-corner.tl { top: 4px; left: 4px; border-right: 0; border-bottom: 0; } .conf-corner.tr { top: 4px; right: 4px; border-left: 0; border-bottom: 0; }
+.conf-corner.bl { bottom: 4px; left: 4px; border-right: 0; border-top: 0; } .conf-corner.br { bottom: 4px; right: 4px; border-left: 0; border-top: 0; }
+.conf-showcase-actions { display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem; }
+
+/* --- Home: box in evidenza --- */
+.conf-banner { background: linear-gradient(135deg, var(--burgundy), #3a0f0f); padding: 3.5rem 0; color: var(--cream); }
+.conf-banner-inner { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; justify-items: center; }
+.conf-thumb { width: 190px; padding: 8px; border: 0; cursor: zoom-in; background: linear-gradient(135deg, var(--gold-lt), var(--gold)); border-radius: 4px; box-shadow: 0 14px 34px rgba(0,0,0,.5); transform: rotate(-3deg); transition: var(--transition); }
+.conf-thumb:hover { transform: rotate(0) scale(1.04); }
+.conf-thumb:focus-visible { outline: 3px solid var(--cream); outline-offset: 4px; }
+.conf-thumb img { display: block; width: 100%; height: auto; }
+.conf-banner-text { text-align: center; }
+.conf-banner h2 { font-family: var(--font-serif); font-size: clamp(1.5rem, 3.2vw, 2.4rem); line-height: 1.25; margin: .25rem 0 1.1rem; color: var(--cream); }
+.conf-banner h2 span { display: block; font-size: .6em; color: var(--gold-lt); margin-top: .4rem; }
+.conf-badge-gold { background: var(--gold); color: var(--ink); }
+.conf-chips { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+.conf-chips li { background: rgba(245,237,216,.12); border: 1px solid rgba(201,168,76,.5); border-radius: 999px; padding: .4rem .9rem; font-family: var(--font-sans); font-size: .9rem; }
+.conf-banner p { font-size: 1.15rem; max-width: 620px; margin: 0 auto 1.5rem; opacity: .92; }
+.conf-banner .conf-actions { justify-content: center; }
+.teaser { padding-top: 3.5rem; }
+@media (min-width: 800px) {
+  .conf-banner-inner { grid-template-columns: 220px 1fr; gap: 3rem; justify-items: start; }
+  .conf-thumb { width: 220px; }
+  .conf-banner-text { text-align: left; }
+  .conf-chips, .conf-banner .conf-actions { justify-content: flex-start; }
+  .conf-banner p { margin-left: 0; }
+}
+/* Navbar: 8 voci - compattazione desktop e menu a hamburger su tablet */
+.site-nav a { white-space: nowrap; }
+@media (min-width: 768px) and (max-width: 1099px) {
+    .site-nav, .header-social { display: none; }
+    .nav-toggle { display: flex; }
+    .header-inner { height: 64px; }
+}
+@media (min-width: 1100px) and (max-width: 1399px) {
+    .site-nav a { padding: .5rem .55rem; letter-spacing: .05em; font-size: .78rem; }
+    .site-nav a:hover::after, .site-nav a.active::after { left: .55rem; right: .55rem; }
+    .header-social { gap: .4rem; }
+    .header-logo { gap: .6rem; }
+}
